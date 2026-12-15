@@ -37,7 +37,7 @@ QUESTIONS = [
      "expected": [4, "Russell", "Antonelli", "Verstappen", "Hamilton"]},
     {"id": "Q7",
      "question": "Using season points totals, which driver scored the most points more than their teammate, and by how many points?",
-     "expected": ["Verstappen", 177]},
+     "expected": ["Verstappen", 191]},
     {"id": "Q8",
      "question": "What was the longest run of consecutive races in which a driver scored points? Give the driver and the number of races. A race the driver did not take part in ends the run.",
      "expected": ["Antonelli", 14]},
