@@ -1,0 +1,1123 @@
+run_time,model,question_id,run,correct,model_answer,expected,total_seconds,input_tokens,cache_write_tokens,cache_read_tokens,output_tokens,thinking_tokens,cost_usd,stop_reason,full_reply,thinking_summary
+2026-12-15 13:23:26,claude-haiku-5-5,Q1,1,True,"Qatar, 31.476 seconds","['Qatar', 31.476]",3.1,90,24062,0,612,391,0.005127,end_turn,"The gap between 1st and 2nd is the ""+X"" value in the 2nd-place row for each race. Both finishers in each race completed the same number of laps, so these values are direct time gaps.
+
+The largest gaps by race:
+- Qatar: +31.476 s
+- Barcelona-Catalunya: +19.561 s
+- Japan: +13.722 s
+- Hungary: +15.080 s
+- Brazil: +14.602 s
+
+The rest are smaller. Qatar has the largest gap, with Kimi Antonelli winning in 1:23:58.209 and George Russell 31.476 seconds behind.
+
+ANSWER: Qatar, 31.476 seconds",
+2026-12-15 13:23:26,claude-haiku-5-5,Q2,1,True,"Kimi Antonelli, 118 points","['Antonelli', 118]",3.3,98,0,24062,919,732,0.00071,end_turn,"Using the first five races in the table (Australia, China, Japan, Miami, Canada), Kimi Antonelli scored the most points:
+
+- **Australia:** 2nd, 18 points
+- **China:** 1st, 25 points
+- **Japan:** 1st, 25 points
+- **Miami:** 1st, 25 points
+- **Canada:** 1st, 25 points
+
+Total: 18 + 25 + 25 + 25 + 25 = 118. The next highest is George Russell with 67 points.
+
+ANSWER: Kimi Antonelli, 118 points",
+2026-12-15 13:23:26,claude-haiku-5-5,Q3,1,True,"Lance Stroll, 14","['Stroll', 14]",11.6,75,0,24062,3464,3183,0.00198,end_turn,"Counting only rows where the Time/Retired column says ""DNF"" (not ""DNS"" or lapped finishes), **Lance Stroll** has the most, with 14 DNFs:
+
+- China (9 laps)
+- Japan (30 laps)
+- Monaco (56 laps)
+- Barcelona-Catalunya (5 laps)
+- Austria (45 laps)
+- Belgium (25 laps)
+- Netherlands (45 laps)
+- Italy (26 laps)
+- Spain (12 laps)
+- Azerbaijan (7 laps)
+- Singapore (36 laps)
+- Mexico (5 laps)
+- Brazil (30 laps)
+- Qatar (25 laps)
+
+The next highest are Valtteri Bottas with 11 and Fernando Alonso with 9.
+
+ANSWER: Lance Stroll, 14",
+2026-12-15 13:23:26,claude-haiku-5-5,Q4,1,True,"Kimi Antonelli, 8","['Antonelli', 8]",6.3,87,0,24062,1720,1391,0.001109,end_turn,"Counting the ""Yes"" entries in the Set Fastest Lap column, race by race:
+
+- **Kimi Antonelli: 8** (China, Japan, Canada, Monaco, Austria, Great Britain, Brazil, Qatar)
+- Charles Leclerc: 4 (Hungary, Netherlands, Singapore, United States)
+- Max Verstappen: 3 (Australia, Bahrain, Abu Dhabi)
+- Lando Norris: 2 (Miami, Belgium)
+- Lewis Hamilton: 2 (Barcelona-Catalunya, Mexico)
+- George Russell: 2 (Spain, Azerbaijan)
+- Liam Lawson: 1 (Las Vegas)
+
+Italy is the only race with no fastest lap set. The total of 22 matches the 22 ""Yes"" entries across the 23 races.
+
+Kimi Antonelli set the most fastest laps.
+
+ANSWER: Kimi Antonelli, 8",
+2026-12-15 13:23:26,claude-haiku-5-5,Q5,1,True,Kimi Antonelli,['Antonelli'],1.0,72,0,24062,138,55,0.000317,end_turn,"In the Monaco rows, position 1 is Kimi Antonelli (Mercedes), who started from grid position 1, completed 78 laps in 2:23:31.243, and set the fastest lap.
+
+ANSWER: Kimi Antonelli",
+2026-12-15 13:23:26,claude-haiku-5-5,Q6,1,True,"4 drivers: Kimi Antonelli, George Russell, Lewis Hamilton, Max Verstappen","[4, 'Russell', 'Antonelli', 'Verstappen', 'Hamilton']",28.4,106,0,24062,7751,7129,0.004127,end_turn,"Cumulative points after each round, in race order, show four drivers holding 2nd place at some point.
+
+- **After Australia:** Russell 25, **Antonelli 18** (2nd), Leclerc 15.
+- **After China:** Antonelli and Russell are tied on 43 for the lead, so nobody holds 2nd.
+- **After Japan:** Antonelli 68, **Russell 55** (2nd).
+- **After Miami:** Antonelli 93, **Russell 67** (2nd).
+- **After Monaco:** Antonelli 143, **Hamilton 79** (2nd, ahead of Russell 67).
+- **After Barcelona through Italy:** Hamilton stays 2nd. The last switch is after Great Britain (Hamilton 129, Russell 128), and Hamilton is still 2nd after Italy (171 vs Russell 167).
+- **After Spain:** **Russell 177** (2nd, ahead of Hamilton 171).
+- **After Azerbaijan:** Russell 202 (2nd).
+- **After Bahrain:** Russell 202, Hamilton 194. Russell remains 2nd.
+- **After Singapore:** Russell 204 (2nd).
+- **After United States:** **Verstappen 216** (2nd, ahead of Hamilton 214 and Russell 208).
+- **After Mexico through Abu Dhabi:** Verstappen stays 2nd. The lead is Antonelli throughout, and Verstappen finishes on 321 in 2nd.
+
+Antonelli held 2nd only after the first round. Russell, Hamilton and Verstappen each held it for multiple stretches. No other driver (Leclerc, Norris, Piastri) was ever 2nd.
+
+ANSWER: 4 drivers: Kimi Antonelli, George Russell, Lewis Hamilton, Max Verstappen",
+2026-12-15 13:23:26,claude-haiku-5-5,Q7,1,True,"Max Verstappen, by 191 points (321 vs. Isack Hadjar's 130)","['Verstappen', 191]",36.9,99,0,24062,11365,11123,0.005933,end_turn,"**Verstappen scored 191 more points than his main teammate, Isack Hadjar.**
+
+Hadjar made 20 starts for Red Bull Racing, while Liam Lawson made only 3 (Netherlands, Italy, Spain), so Hadjar is Verstappen's main teammate. Verstappen finished on 321 points and Hadjar on 130.
+
+Other large gaps for comparison:
+- Antonelli (411) vs. Russell (260): 151 points
+- Norris (251) vs. Piastri (179): 72 points
+- Hamilton (256) vs. Leclerc (228): 28 points
+
+ANSWER: Max Verstappen, by 191 points (321 vs. Isack Hadjar's 130)",
+2026-12-15 13:23:26,claude-haiku-5-5,Q8,1,True,"Kimi Antonelli, 14 races","['Antonelli', 14]",42.1,104,0,24062,11786,11330,0.006144,end_turn,"**Approach:** I listed the 23 races in table order, then for each driver marked which races they scored points in and found the longest unbroken run. A race with no points, or one they didn't start, ends the run.
+
+**Longest runs by driver:**
+- **Kimi Antonelli:** Scored in every race from Belgium through Abu Dhabi, 14 consecutive races. His other runs are shorter: 6 from Australia to Monaco, then a break at Great Britain (0 points).
+- **Max Verstappen:** 11 consecutive races (Italy to Abu Dhabi).
+- **Lewis Hamilton:** 9 consecutive races (Azerbaijan to Abu Dhabi), and 8 from Australia to Austria.
+- **Charles Leclerc:** 10 consecutive races (Spain to Abu Dhabi).
+- **George Russell:** 7 consecutive races (Singapore to Abu Dhabi).
+- **Lando Norris:** 8 consecutive races (Bahrain to Abu Dhabi).
+- **Hadjar:** 7 consecutive races (Canada to Hungary).
+- **Others** (Piastri, Lawson, Lindblad, Gasly, and the rest): 5 or fewer.
+
+Antonelli's 14-race run is the longest of any driver.
+
+ANSWER: Kimi Antonelli, 14 races",
+2026-12-15 13:23:26,claude-haiku-5-5,Q9,1,True,13,[13],6.1,121,0,24062,1657,1234,0.001081,end_turn,"I went through all 23 races where both Lewis Hamilton and Charles Leclerc appear, comparing their finishing positions. A classified finish (a numbered position) beats an NC finish.
+
+- **Hamilton ahead (13 races):** China (3 vs 4), Miami (6 vs 8), Canada (2 vs 4), Monaco (2 vs Leclerc NC), Barcelona-Catalunya (1 vs 15), Austria (5 vs 8), Netherlands (4 vs 5), Italy (6 vs Leclerc NC), Bahrain (3 vs 4), Mexico (2 vs 4), Las Vegas (7 vs 10), Qatar (6 vs 7), Abu Dhabi (6 vs 7).
+- **Leclerc ahead (10 races):** Australia (3 vs 4), Japan (3 vs 6), Great Britain (1 vs 3), Belgium (2 vs 4), Hungary (4 vs 5), Spain (Hamilton NC), Azerbaijan (4 vs 6), Singapore (2 vs 6), United States (2 vs 4), Brazil (8 vs 9).
+
+Hamilton finished ahead of Leclerc in 13 races.
+
+ANSWER: 13",
+2026-12-15 13:23:26,claude-fable-5-2,Q1,1,True,"Qatar, 31.476 seconds","['Qatar', 31.476]",7.0,90,24062,0,690,258,0.413312,end_turn,"Comparing the 2nd-place gap to the winner in each race:
+
+| Race | Gap (s) |
+|---|---|
+| Australia | 2.974 |
+| China | 5.515 |
+| Japan | 13.722 |
+| Miami | 3.264 |
+| Canada | 10.768 |
+| Monaco | 6.271 |
+| Barcelona-Catalunya | 19.561 |
+| Austria | 1.611 |
+| Great Britain | 0.427 |
+| Belgium | 1.952 |
+| Hungary | 15.080 |
+| Netherlands | 11.536 |
+| Italy | 3.857 |
+| Spain | 4.351 |
+| Azerbaijan | 0.196 |
+| Bahrain | 2.307 |
+| Singapore | 7.335 |
+| United States | 13.078 |
+| Mexico | 0.799 |
+| Brazil | 14.602 |
+| Las Vegas | 0.639 |
+| Qatar | 31.476 |
+| Abu Dhabi | 1.672 |
+
+The largest gap was in Qatar, where Kimi Antonelli won by 31.476 seconds over George Russell; the next largest was Barcelona-Catalunya at 19.561 seconds.
+
+ANSWER: Qatar, 31.476 seconds",
+2026-12-15 13:23:26,claude-fable-5-2,Q2,1,True,"Kimi Antonelli, 118 points","['Antonelli', 118]",4.2,98,0,24062,306,96,0.017836,end_turn,"The first five races in the table are Australia, China, Japan, Miami and Canada.
+
+Kimi Antonelli's points in those races:
+- Australia: 2nd, 18 points
+- China: 1st, 25 points
+- Japan: 1st, 25 points
+- Miami: 1st, 25 points
+- Canada: 1st, 25 points
+
+That totals 18 + 25 + 25 + 25 + 25 = 118 points.
+
+The nearest rival is George Russell with 25 + 18 + 12 + 12 + 0 = 67 points, so no other driver comes close.
+
+ANSWER: Kimi Antonelli, 118 points",
+2026-12-15 13:23:26,claude-fable-5-2,Q3,1,True,"Lance Stroll, 14","['Stroll', 14]",9.3,75,0,24062,905,693,0.041612,end_turn,"Counting every row where the Time/Retired column reads ""DNF"" (so excluding DNS entries and unclassified finishes such as Stroll's ""+15 laps"" in Australia), Lance Stroll has the most.
+
+Stroll's 14 DNFs came in China, Japan, Monaco, Barcelona-Catalunya, Austria, Belgium, Netherlands, Italy, Spain, Azerbaijan, Singapore, Mexico, Brazil and Qatar.
+
+The next closest drivers were Valtteri Bottas with 11 and Fernando Alonso with 9.
+
+ANSWER: Lance Stroll, 14",
+2026-12-15 13:23:26,claude-fable-5-2,Q4,1,True,"Kimi Antonelli, 8","['Antonelli', 8]",7.0,87,0,24062,749,340,0.035468,end_turn,"Going race by race through the Set Fastest Lap column, the driver marked ""Yes"" was:
+
+- Australia: Verstappen
+- China: Antonelli
+- Japan: Antonelli
+- Miami: Norris
+- Canada: Antonelli
+- Monaco: Antonelli
+- Barcelona-Catalunya: Hamilton
+- Austria: Antonelli
+- Great Britain: Antonelli
+- Belgium: Norris
+- Hungary: Leclerc
+- Netherlands: Leclerc
+- Italy: no driver marked ""Yes""
+- Spain: Russell
+- Azerbaijan: Russell
+- Bahrain: Verstappen
+- Singapore: Leclerc
+- United States: Leclerc
+- Mexico: Hamilton
+- Brazil: Antonelli
+- Las Vegas: Lawson
+- Qatar: Antonelli
+- Abu Dhabi: Verstappen
+
+Totals: Antonelli 8, Leclerc 4, Verstappen 3, Norris 2, Hamilton 2, Russell 2, Lawson 1.
+
+Kimi Antonelli set the most fastest laps, with 8.
+
+ANSWER: Kimi Antonelli, 8",
+2026-12-15 13:23:26,claude-fable-5-2,Q5,1,True,Kimi Antonelli,['Antonelli'],2.9,72,0,24062,98,0,0.009308,end_turn,"Looking at the Monaco rows in the table, the driver listed in Position 1 is Kimi Antonelli (Mercedes), who started from grid position 1, completed 78 laps, with a time of 2:23:31.243, earning 25 points.
+
+ANSWER: Kimi Antonelli",
+2026-12-15 13:23:26,claude-fable-5-2,Q6,1,True,"4 — Kimi Antonelli, George Russell, Lewis Hamilton, Max Verstappen","[4, 'Russell', 'Antonelli', 'Verstappen', 'Hamilton']",31.0,106,0,24062,3931,3118,0.1629,end_turn,"**Approach:** I summed each driver's points race by race and noted who sat 2nd after each round.
+
+| After race | Leader (pts) | 2nd place (pts) |
+|---|---|---|
+| Australia | Russell 25 | Antonelli 18 |
+| China | Antonelli 43 / Russell 43 (tied) | the other of the two |
+| Japan | Antonelli 68 | Russell 55 |
+| Miami | Antonelli 93 | Russell 67 |
+| Canada | Antonelli 118 | Russell 67 |
+| Monaco | Antonelli 143 | Hamilton 79 |
+| Barcelona-Catalunya | Antonelli 143 | Hamilton 104 |
+| Austria | Antonelli 158 | Hamilton 114 |
+| Great Britain | Antonelli 158 | Hamilton 129 |
+| Belgium | Antonelli 183 | Hamilton 141 |
+| Hungary | Antonelli 198 | Hamilton 151 |
+| Netherlands | Antonelli 216 | Hamilton 163 |
+| Italy | Antonelli 241 | Hamilton 171 |
+| Spain | Antonelli 266 | Russell 177 |
+| Azerbaijan | Antonelli 276 | Russell 202 |
+| Bahrain | Antonelli 294 | Russell 202 |
+| Singapore | Antonelli 309 | Russell 204 |
+| United States | Antonelli 334 | Verstappen 216 |
+| Mexico | Antonelli 349 | Verstappen 241 |
+| Brazil | Antonelli 359 | Verstappen 259 |
+| Las Vegas | Antonelli 371 | Verstappen 284 |
+| Qatar | Antonelli 396 | Verstappen 296 |
+| Abu Dhabi | Antonelli 411 | Verstappen 321 |
+
+After China, Antonelli and Russell were level on 43 with identical results (one win and one second each), so the table cannot separate them. This does not affect the answer, because Antonelli was clearly 2nd after Australia and Russell was clearly 2nd after Japan.
+
+Four different drivers held 2nd place: Kimi Antonelli, George Russell, Lewis Hamilton and Max Verstappen.
+
+ANSWER: 4 — Kimi Antonelli, George Russell, Lewis Hamilton, Max Verstappen",
+2026-12-15 13:23:26,claude-fable-5-2,Q7,1,True,"Max Verstappen, by 191 points over Isack Hadjar","['Verstappen', 191]",20.8,99,0,24062,2476,1980,0.104644,end_turn,"**Approach:** I summed each driver's points across all 23 races and compared each driver with the teammate who started the most races for the same team.
+
+**Red Bull Racing** (Hadjar started 20 races for the team, Lawson only 3, so Hadjar is Verstappen's main teammate):
+
+- Max Verstappen: 8 + 0 + 4 + 10 + 15 + 0 + 12 + 18 + 0 + 15 + 18 + 0 + 15 + 18 + 18 + 25 + 25 + 15 + 25 + 18 + 25 + 12 + 25 = **321**
+- Isack Hadjar: 0 + 4 + 0 + 0 + 10 + 15 + 8 + 8 + 10 + 8 + 8 + 15 + 10 + 1 + 8 + 2 + 15 + 0 + 4 + 4 = **130**
+- Gap: 321 − 130 = **191**
+
+**Mercedes** (the only other large gap):
+
+- Kimi Antonelli: **411**
+- George Russell: **260**
+- Gap: 151
+
+I did not total the remaining teams exactly. Scanning their results, the Ferrari and McLaren pairs finish close to each other race by race, and no midfield or backmarker driver scores enough points in total to approach a 191-point gap.
+
+So the largest margin over a main teammate is Verstappen's 191 points over Hadjar.
+
+ANSWER: Max Verstappen, by 191 points over Isack Hadjar",
+2026-12-15 13:23:26,claude-fable-5-2,Q8,1,True,"Kimi Antonelli, 14 races","['Antonelli', 14]",15.9,104,0,24062,1818,1423,0.078364,end_turn,"**Method:** I ordered the 23 races as listed and, for each driver, counted the longest unbroken sequence of races with points greater than zero.
+
+**Kimi Antonelli** failed to score at Great Britain (15th, 0 points), then scored in every race from Belgium to Abu Dhabi:
+
+Belgium 25, Hungary 15, Netherlands 18, Italy 25, Spain 25, Azerbaijan 10, Bahrain 18, Singapore 15, United States 25, Mexico 15, Brazil 10, Las Vegas 12, Qatar 25, Abu Dhabi 15 — 14 races.
+
+**Closest rivals:**
+- Lewis Hamilton scored in the first 13 races (Australia through Italy) before retiring in Spain.
+- Max Verstappen scored in the last 11 races (Italy through Abu Dhabi).
+- Charles Leclerc scored in the last 10 races (Spain through Abu Dhabi).
+- Lando Norris had two runs of 8; George Russell and Isack Hadjar each peaked at 7.
+
+No other driver exceeds 14.
+
+ANSWER: Kimi Antonelli, 14 races",
+2026-12-15 13:23:26,claude-fable-5-2,Q9,1,True,13,[13],11.7,121,0,24062,1410,802,0.06218,end_turn,"Comparing the two Ferrari drivers race by race (position shown as Hamilton vs Leclerc):
+
+| Race | Hamilton | Leclerc | Ahead |
+|---|---|---|---|
+| Australia | 4 | 3 | Leclerc |
+| China | 3 | 4 | Hamilton |
+| Japan | 6 | 3 | Leclerc |
+| Miami | 6 | 8 | Hamilton |
+| Canada | 2 | 4 | Hamilton |
+| Monaco | 2 | NC | Hamilton |
+| Barcelona-Catalunya | 1 | 15 | Hamilton |
+| Austria | 5 | 8 | Hamilton |
+| Great Britain | 3 | 1 | Leclerc |
+| Belgium | 4 | 2 | Leclerc |
+| Hungary | 5 | 4 | Leclerc |
+| Netherlands | 4 | 5 | Hamilton |
+| Italy | 6 | NC | Hamilton |
+| Spain | NC | 4 | Leclerc |
+| Azerbaijan | 6 | 4 | Leclerc |
+| Bahrain | 3 | 4 | Hamilton |
+| Singapore | 6 | 2 | Leclerc |
+| United States | 4 | 2 | Leclerc |
+| Mexico | 2 | 4 | Hamilton |
+| Brazil | 9 | 8 | Leclerc |
+| Las Vegas | 7 | 10 | Hamilton |
+| Qatar | 6 | 7 | Hamilton |
+| Abu Dhabi | 6 | 7 | Hamilton |
+
+Hamilton finished ahead in 13 of the 23 races and Leclerc in 10; there was no race where both were non-classified.
+
+ANSWER: 13",
+2026-12-15 13:29:48,claude-haiku-5-5,Q1,1,True,"Qatar, with a gap of 31.476 seconds","['Qatar', 31.476]",3.4,90,0,24062,820,450,0.00066,end_turn,"The gap between 1st and 2nd is the ""+X"" value shown for 2nd place in each race. Comparing those values across all 24 races:
+
+- Australia +2.974, China +5.515, Japan +13.722, Miami +3.264, Canada +10.768, Monaco +6.271
+- Barcelona-Catalunya +19.561, Austria +1.611, Great Britain +0.427, Belgium +1.952, Hungary +15.080
+- Netherlands +11.536, Italy +3.857, Spain +4.351, Azerbaijan +0.196, Bahrain +2.307
+- Singapore +7.335, United States +13.078, Mexico +0.799, Brazil +14.602, Las Vegas +0.639
+- Qatar +31.476, Abu Dhabi +1.672
+
+The largest is Qatar, where Kimi Antonelli won in 1:23:58.209 and George Russell finished 2nd, +31.476 seconds behind. The next largest is Barcelona-Catalunya at +19.561 seconds.
+
+ANSWER: Qatar, with a gap of 31.476 seconds",
+2026-12-15 13:29:48,claude-haiku-5-5,Q1,2,True,"Qatar, 31.476 seconds","['Qatar', 31.476]",3.2,90,0,24062,680,463,0.00059,end_turn,"**Qatar** had the largest gap between 1st and 2nd place. Kimi Antonelli won in 1:23:58.209, and George Russell finished 2nd at +31.476 seconds.
+
+For comparison, the next-largest same-lap gaps were Barcelona-Catalunya (+19.561 s), Japan (+13.722 s), and Hungary (+15.080 s). Brazil's runner-up was +14.602 s, and the United States' was +13.078 s. Races where the runner-up was a lap down (none of the winners' gaps were lap-based here) would not compare in seconds.
+
+ANSWER: Qatar, 31.476 seconds",
+2026-12-15 13:29:48,claude-haiku-5-5,Q1,3,True,"Qatar, 31.476 seconds","['Qatar', 31.476]",3.0,90,0,24062,668,437,0.000584,end_turn,"The gap between 1st and 2nd is the ""+X"" value in the Time/Retired column for the second-place finisher in each race. Races where 2nd place finished a lap down aren't direct comparisons, and none of the races with a lap-down second place has a larger gap than the following.
+
+The largest time gaps are:
+- **Qatar:** +31.476 s (Russell, 2nd, behind Antonelli)
+- Barcelona-Catalunya: +19.561 s
+- Hungary: +15.080 s
+- Brazil: +14.602 s
+- Japan: +13.722 s
+
+Qatar has the largest gap at 31.476 seconds.
+
+ANSWER: Qatar, 31.476 seconds",
+2026-12-15 13:29:48,claude-haiku-5-5,Q2,1,True,"Kimi Antonelli, 118 points","['Antonelli', 118]",4.2,98,0,24062,1174,902,0.000837,end_turn,"**Kimi Antonelli** scored the most points across the first five races (Australia, China, Japan, Miami, Canada), with **118** points.
+
+| Driver | Australia | China | Japan | Miami | Canada | Total |
+|---|---|---|---|---|---|---|
+| Kimi Antonelli | 18 | 25 | 25 | 25 | 25 | **118** |
+| George Russell | 25 | 18 | 12 | 12 | 0 | 67 |
+| Lewis Hamilton | 12 | 15 | 8 | 8 | 18 | 61 |
+| Charles Leclerc | 15 | 12 | 15 | 4 | 12 | 58 |
+
+The table contains no sprint races, so every entry counts toward the total.
+
+ANSWER: Kimi Antonelli, 118 points",
+2026-12-15 13:29:48,claude-haiku-5-5,Q2,2,True,"Kimi Antonelli, 118 points","['Antonelli', 118]",3.3,98,0,24062,906,659,0.000703,end_turn,"Across the first five races in the table (Australia, China, Japan, Miami, Canada), Kimi Antonelli scored the most points.
+
+| Driver | Australia | China | Japan | Miami | Canada | Total |
+|---|---|---|---|---|---|---|
+| Kimi Antonelli | 18 | 25 | 25 | 25 | 25 | 118 |
+| George Russell | 25 | 18 | 12 | 12 | 0 | 67 |
+| Lewis Hamilton | 12 | 15 | 8 | 8 | 18 | 61 |
+| Charles Leclerc | 15 | 12 | 15 | 4 | 12 | 58 |
+
+ANSWER: Kimi Antonelli, 118 points",
+2026-12-15 13:29:48,claude-haiku-5-5,Q2,3,True,"Kimi Antonelli, 118 points","['Antonelli', 118]",3.4,98,0,24062,969,782,0.000735,end_turn,"Using the first five races in the table (Australia, China, Japan, Miami, Canada), Kimi Antonelli scored the most points:
+
+- Australia: 2nd, 18 points
+- China: 1st, 25 points
+- Japan: 1st, 25 points
+- Miami: 1st, 25 points
+- Canada: 1st, 25 points
+
+Total: 18 + 25 + 25 + 25 + 25 = 118. The next highest are George Russell (67) and Lewis Hamilton (61).
+
+ANSWER: Kimi Antonelli, 118 points",
+2026-12-15 13:29:48,claude-haiku-5-5,Q3,1,True,"Lance Stroll, 14","['Stroll', 14]",10.7,75,0,24062,3069,2864,0.001783,end_turn,"Counting rows where the Time/Retired column reads ""DNF"" (excluding ""DNS"" and classified finishers, even when they finished laps down), Lance Stroll has the most.
+
+**Lance Stroll: 14 DNFs** (China, Japan, Monaco, Barcelona, Austria, Belgium, Netherlands, Italy, Spain, Azerbaijan, Singapore, Brazil, Mexico, Qatar)
+
+For comparison, Fernando Alonso has 9, Valtteri Bottas has 11, and no other driver has more than 6.
+
+ANSWER: Lance Stroll, 14",
+2026-12-15 13:29:48,claude-haiku-5-5,Q3,2,True,"Lance Stroll, 14","['Stroll', 14]",13.9,75,0,24062,3992,3766,0.002244,end_turn,"Lance Stroll had the most DNFs, with 14. I counted only rows where the Time/Retired column says ""DNF"". Cars classified after lapping or retiring (e.g., ""+15 laps"", ""+4 laps"") and DNS entries were excluded.
+
+Stroll's DNFs by race: China, Japan, Monaco, Barcelona-Catalunya, Austria, Belgium, Netherlands, Italy, Spain, Azerbaijan, Singapore, Mexico, Brazil, and Qatar.
+
+The next highest were Valtteri Bottas with 11 DNFs and Fernando Alonso with 9.
+
+ANSWER: Lance Stroll, 14",
+2026-12-15 13:29:48,claude-haiku-5-5,Q3,3,True,"Lance Stroll, 14","['Stroll', 14]",12.9,75,0,24062,3726,3527,0.002111,end_turn,"Lance Stroll had the most DNFs. I counted rows where Time/Retired is ""DNF"" and excluded ""DNS"" (did not start) and classified finishers, including those running laps down.
+
+Stroll's DNFs were in China, Japan, Monaco, Barcelona, Austria, Belgium, the Netherlands, Italy, Spain, Singapore, Azerbaijan, Mexico, Brazil and Qatar, for 14 in total. The next highest were Valtteri Bottas with 11 and Fernando Alonso with 9.
+
+ANSWER: Lance Stroll, 14",
+2026-12-15 13:29:48,claude-haiku-5-5,Q4,1,True,"Kimi Antonelli, 8 fastest laps","['Antonelli', 8]",5.5,87,0,24062,1582,1239,0.00104,end_turn,"Antonelli set the most fastest laps, with 8. I counted the ""Yes"" entries in the Set Fastest Lap column for each driver across the 23 races. Italy had no fastest lap set, so the total is 22 across the season.
+
+| Driver | Fastest laps | Races |
+|---|---|---|
+| Kimi Antonelli | 8 | China, Japan, Canada, Monaco, Austria, Great Britain, Brazil, Qatar |
+| Charles Leclerc | 4 | Hungary, Netherlands, Singapore, United States |
+| Max Verstappen | 3 | Australia, Bahrain, Abu Dhabi |
+| Lando Norris | 2 | Miami, Belgium |
+| Lewis Hamilton | 2 | Barcelona-Catalunya, Mexico |
+| George Russell | 2 | Spain, Azerbaijan |
+| Liam Lawson | 1 | Las Vegas |
+
+ANSWER: Kimi Antonelli, 8 fastest laps",
+2026-12-15 13:29:48,claude-haiku-5-5,Q4,2,True,"Kimi Antonelli, 8","['Antonelli', 8]",5.1,87,0,24062,1408,1081,0.000953,end_turn,"Counting the ""Yes"" entries in the Set Fastest Lap column race by race:
+
+- **Kimi Antonelli (8):** China, Japan, Canada, Monaco, Austria, Great Britain, Brazil, Qatar
+- **Charles Leclerc (4):** Hungary, Netherlands, Singapore, United States
+- **Max Verstappen (3):** Australia, Bahrain, Abu Dhabi
+- **Lando Norris (2):** Miami, Belgium
+- **Lewis Hamilton (2):** Barcelona-Catalunya, Mexico
+- **George Russell (2):** Spain, Azerbaijan
+- **Liam Lawson (1):** Las Vegas
+
+Italy has no ""Yes"" entries. The total of 22 matches the 22 races with a fastest-lap flag, so the count is consistent.
+
+Kimi Antonelli set the most fastest laps, with 8.
+
+ANSWER: Kimi Antonelli, 8",
+2026-12-15 13:29:48,claude-haiku-5-5,Q4,3,True,"Kimi Antonelli, 8","['Antonelli', 8]",5.6,87,0,24062,1569,1257,0.001034,end_turn,"Counting the ""Yes"" entries in the Set Fastest Lap column by driver across the 22 races:
+
+- **Kimi Antonelli: 8** (China, Japan, Canada, Monaco, Austria, Great Britain, Brazil, Qatar)
+- Charles Leclerc: 4 (Hungary, Netherlands, Singapore, United States)
+- Max Verstappen: 3 (Australia, Bahrain, Abu Dhabi)
+- Lando Norris: 2 (Miami, Belgium)
+- Lewis Hamilton: 2 (Barcelona-Catalunya, Mexico)
+- George Russell: 2 (Spain, Azerbaijan)
+- Liam Lawson: 1 (Las Vegas)
+
+The total is 22, matching the 22 races with a ""Yes"" entry. Italy is the only race with no fastest lap set.
+
+ANSWER: Kimi Antonelli, 8",
+2026-12-15 13:29:48,claude-haiku-5-5,Q5,1,True,Kimi Antonelli,['Antonelli'],1.0,72,0,24062,160,66,0.000328,end_turn,"The Monaco rows in the table show Position 1 as Kimi Antonelli (No. 12, Mercedes, 78 laps, time 2:23:31.243). Lewis Hamilton was second and Isack Hadjar third.
+
+ANSWER: Kimi Antonelli",
+2026-12-15 13:29:48,claude-haiku-5-5,Q5,2,True,Kimi Antonelli,['Antonelli'],1.1,72,0,24062,152,48,0.000324,end_turn,"The Monaco rows show position 1 as Kimi Antonelli (Mercedes, No. 12), who completed 78 laps in a time of 2:23:31.243. Lewis Hamilton was second, six seconds behind, and Isack Hadjar was third.
+
+ANSWER: Kimi Antonelli",
+2026-12-15 13:29:48,claude-haiku-5-5,Q5,3,True,Kimi Antonelli,['Antonelli'],1.3,72,0,24062,145,49,0.00032,end_turn,"The Monaco rows show Kimi Antonelli in position 1 (Mercedes, car No. 12, 78 laps, time 2:23:31.243, 25 points). Lewis Hamilton was second and Isack Hadjar third.
+
+ANSWER: Kimi Antonelli",
+2026-12-15 13:29:48,claude-haiku-5-5,Q6,1,True,"4 drivers: Kimi Antonelli, George Russell, Lewis Hamilton and Max Verstappen","[4, 'Russell', 'Antonelli', 'Verstappen', 'Hamilton']",28.9,106,0,24062,8046,7511,0.004274,end_turn,"I added up each driver's points race by race, in the order the races appear in the table (23 races), and recorded who was second after each one.
+
+**Second place after each race:**
+- **After Australia:** Antonelli 18, behind Russell 25. **Antonelli is 2nd.**
+- **After China:** Russell and Antonelli are tied on 43, so both share 2nd.
+- **After Japan, Miami, Canada:** Russell is 2nd (55, 67, 67).
+- **After Monaco:** Hamilton (79) overtakes Russell (67) for 2nd. **Hamilton is 2nd.**
+- **Barcelona through Italy:** Hamilton stays 2nd (104, 114, 129, 141, 151, 163, 171) ahead of Russell.
+- **After Spain:** Russell (177) moves ahead of Hamilton (171). **Russell is 2nd.**
+- **Azerbaijan through Singapore:** Russell stays 2nd (202, 202, 204).
+- **After the United States:** Verstappen (216) moves ahead of Hamilton (214). **Verstappen is 2nd.**
+- **Mexico through Abu Dhabi:** Verstappen stays 2nd to the end of the season (321 final).
+
+Norris, Leclerc, Piastri and the others never reached 2nd place.
+
+So four different drivers held 2nd at some point: Kimi Antonelli, George Russell, Lewis Hamilton and Max Verstappen.
+
+ANSWER: 4 drivers: Kimi Antonelli, George Russell, Lewis Hamilton and Max Verstappen",
+2026-12-15 13:29:48,claude-haiku-5-5,Q6,2,True,"4 — Kimi Antonelli, George Russell, Lewis Hamilton, Max Verstappen","[4, 'Russell', 'Antonelli', 'Verstappen', 'Hamilton']",28.6,106,0,24062,8151,7495,0.004327,end_turn,"**Answer: 4 drivers held 2nd place: Kimi Antonelli, George Russell, Lewis Hamilton and Max Verstappen.**
+
+I totalled the points cumulatively in calendar order (the order of the table) and noted who was second after each round.
+
+- **After Australia:** Russell 25, Antonelli 18. Antonelli is 2nd.
+- **After China:** Russell and Antonelli are tied on 43. Both are level for 2nd, and Antonelli had already been 2nd after Australia.
+- **After Japan:** Antonelli 68, Russell 55. Russell is 2nd.
+- **After Miami and Canada:** Russell remains 2nd (67 after Miami; 67 vs Hamilton's 61 after Canada).
+- **After Monaco:** Antonelli 143, Hamilton 79, Russell 67. Hamilton becomes 2nd.
+- **Barcelona to Italy:** Hamilton stays 2nd (104, 114, 129, 141, 151, 163, 171), with Russell chasing (85, 110, 128, 128, 134, 149, 167).
+- **After Spain:** Russell 177, Hamilton 171. Russell is 2nd.
+- **Azerbaijan to Singapore:** Russell stays 2nd (202, 202, 204), with Hamilton close behind (179, 194, 202).
+- **After the United States:** Verstappen 216, Hamilton 214, Russell 208. Verstappen becomes 2nd for the first time.
+- **Mexico to Abu Dhabi:** Verstappen stays 2nd (241, 259, 284, 296, 321). Antonelli leads the championship throughout after Monaco.
+
+No other driver was ever 2nd. Leclerc peaked at 3rd, and Norris and Piastri never got above 3rd.
+
+ANSWER: 4 — Kimi Antonelli, George Russell, Lewis Hamilton, Max Verstappen",
+2026-12-15 13:29:48,claude-haiku-5-5,Q6,3,True,"4 — Kimi Antonelli, George Russell, Lewis Hamilton, Max Verstappen","[4, 'Russell', 'Antonelli', 'Verstappen', 'Hamilton']",31.3,106,0,24062,8793,8041,0.004648,end_turn,"**Answer: 4 drivers held 2nd place at some point.**
+
+I tallied cumulative points in the order the races appear in the table, then identified the driver in 2nd after each round.
+
+- **After Australia:** Russell 25, **Antonelli 18** (2nd)
+- **After China:** Antonelli 43 and Russell 43 are tied, so neither has a clear 2nd place.
+- **After Japan:** Antonelli 68, **Russell 55** (2nd)
+- **After Miami:** Antonelli 93, **Russell 67** (2nd)
+- **After Canada:** Antonelli 118, **Russell 67** (2nd)
+- **After Monaco:** Antonelli 143, **Hamilton 79** (2nd)
+- **After Barcelona-Catalunya:** Antonelli 143, **Hamilton 104** (2nd)
+- **After Austria:** Antonelli 158, **Hamilton 114** (2nd; Russell 110)
+- **After Great Britain:** Antonelli 158, **Hamilton 129** (2nd; Russell 128)
+- **After Belgium through Italy:** Antonelli leads, **Hamilton** is 2nd (e.g. 171 vs Russell 167 after Italy)
+- **After Spain:** Antonelli 266, **Russell 177** (2nd; Hamilton 171)
+- **After Azerbaijan, Bahrain and Singapore:** Antonelli leads, **Russell** is 2nd (e.g. 204 vs Hamilton 202 after Singapore)
+- **After United States:** Antonelli 334, **Verstappen 216** (2nd; Hamilton 214)
+- **From Mexico to Abu Dhabi:** Antonelli leads, **Verstappen** is 2nd (321 vs Antonelli 411 at the end)
+
+The China tie does not change the result, since Russell is already the other 2nd-place contender elsewhere. Leclerc, Piastri and Norris never reached 2nd.
+
+The four drivers are Kimi Antonelli, George Russell, Lewis Hamilton and Max Verstappen.
+
+ANSWER: 4 — Kimi Antonelli, George Russell, Lewis Hamilton, Max Verstappen",
+2026-12-15 13:29:48,claude-haiku-5-5,Q7,1,True,"Max Verstappen, by 191 points (321 vs. Isack Hadjar's 130)","['Verstappen', 191]",38.1,99,0,24062,11443,10681,0.005972,end_turn,"**Approach:** I totaled each driver's points across all 23 races, grouped drivers by team, and identified each team's main teammate as the other driver with the most starts for that team. I then compared each driver's total with that teammate's.
+
+**Season totals (selected):**
+- Max Verstappen: 321
+- Isack Hadjar: 130
+- Kimi Antonelli: 411; George Russell: 260
+- Lewis Hamilton: 256; Charles Leclerc: 228
+- Lando Norris: 251; Oscar Piastri: 179
+- Liam Lawson: 78; Arvid Lindblad: 36
+- Pierre Gasly: 52; Franco Colapinto: 35
+- Oliver Bearman: 20; Esteban Ocon: 7
+- Gabriel Bortoleto: 15; Nico Hülkenberg: 12
+- Carlos Sainz: 11; Alexander Albon: 5
+- Fernando Alonso: 7; Lance Stroll: 0
+- Sergio Pérez: 0; Valtteri Bottas: 0
+
+**Teammate pairings:**
+- **Red Bull:** Verstappen started all 23 races. Hadjar started 20 (missing the Netherlands, Italy and Spain). Lawson drove for Red Bull in only 3 races, so Hadjar is Verstappen's main teammate. Gap: 321 − 130 = 191.
+- **Mercedes:** Antonelli leads Russell by 151.
+- **McLaren:** Norris leads Piastri by 72.
+- **Ferrari:** Hamilton leads Leclerc by 28.
+- **Racing Bulls:** Lawson leads Lindblad by 42.
+- **Alpine:** Gasly leads Colapinto by 17.
+- **Haas:** Bearman leads Ocon by 13.
+- **Williams:** Sainz leads Albon by 6.
+- **Audi:** Bortoleto leads Hülkenberg by 3.
+- **Aston Martin:** Alonso leads Stroll by 7.
+
+The largest margin over a main teammate is Max Verstappen's 191 points over Isack Hadjar.
+
+ANSWER: Max Verstappen, by 191 points (321 vs. Isack Hadjar's 130)",
+2026-12-15 13:29:48,claude-haiku-5-5,Q7,2,True,"Max Verstappen, by 191 points","['Verstappen', 191]",25.2,99,0,24062,7177,6818,0.003839,end_turn,"Max Verstappen scored 321 points and his main teammate, Isack Hadjar, scored 130, so Verstappen led by 191 points.
+
+**Teammate pairs** (by races started):
+- **Red Bull Racing:** Verstappen started 23 races. Hadjar started 19 and Lawson only 3 (Netherlands, Italy, Spain), so Hadjar is Verstappen's main teammate.
+- **Mercedes:** Russell 260 vs Antonelli 411, Antonelli ahead by 151.
+- **Ferrari:** Hamilton 256 vs Leclerc 228, Hamilton ahead by 28.
+- **McLaren:** Norris 251 vs Piastri 179, Norris ahead by 72.
+- **Other teams:** Racing Bulls, Haas, Alpine, Williams, Audi, Aston Martin and Cadillac pairs have much smaller totals, so none comes close to 191.
+
+Verstappen's gap to Hadjar is the largest of these.
+
+ANSWER: Max Verstappen, by 191 points",
+2026-12-15 13:29:48,claude-haiku-5-5,Q7,3,True,"Max Verstappen, by 191 points","['Verstappen', 191]",19.6,99,0,24062,5748,5448,0.003125,end_turn,"**Max Verstappen** scored the most points above his main teammate, outscoring Isack Hadjar by **191 points** (321 to 130).
+
+Points use the standard scale (25-18-15-12-10-8-6-4-2-1 for P1-P10), with no points for non-scoring finishers, and the fastest-lap column is ignored. Verstappen started all 23 races for Red Bull Racing. Hadjar started 20 of those races for the team, while Liam Lawson started only 3 (Netherlands, Italy, Spain), so Hadjar is the main teammate.
+
+Other large gaps, for comparison:
+- Kimi Antonelli (411) over George Russell (260): 151
+- Lando Norris (251) over Oscar Piastri (179): 72
+- Lewis Hamilton (256) over Charles Leclerc (228): 28
+
+ANSWER: Max Verstappen, by 191 points",
+2026-12-15 13:29:48,claude-haiku-5-5,Q8,1,True,"Kimi Antonelli, 14 races","['Antonelli', 14]",32.1,104,0,24062,9135,8619,0.004819,end_turn,"**Approach:** The 23 races appear in the table in calendar order. For each driver I traced consecutive races with a nonzero Points value, where a race missed, a DNF/DNS with no points, or a finish outside the points (position 11 or lower) breaks the run.
+
+**Longest streaks:**
+- **Kimi Antonelli:** 14 consecutive points-scoring races, from Belgium through Abu Dhabi (Belgium, Hungary, Netherlands, Italy, Spain, Azerbaijan, Bahrain, Singapore, United States, Mexico, Brazil, Las Vegas, Qatar, Abu Dhabi). He was classified 15th with no points at the British Grand Prix, which is what starts this run.
+- **Lewis Hamilton:** 13 consecutive, from Australia through Italy, broken by a DNF with no points in Spain.
+- **Max Verstappen:** 11 consecutive, from Italy through Abu Dhabi.
+- **Charles Leclerc:** 10 consecutive, from Spain through Abu Dhabi.
+- **Lando Norris:** 8 consecutive (Barcelona to Spain, and Bahrain to Abu Dhabi).
+- **George Russell:** 7 consecutive (Singapore to Abu Dhabi).
+- **Isack Hadjar:** 7 consecutive (Canada to Hungary).
+
+The other drivers had shorter runs, so Antonelli's 14 races is the longest.
+
+ANSWER: Kimi Antonelli, 14 races",
+2026-12-15 13:29:48,claude-haiku-5-5,Q8,2,True,"Kimi Antonelli, 14 races","['Antonelli', 14]",29.3,104,0,24062,7828,7221,0.004165,end_turn,"**Approach:** Races are taken in calendar order, which gives 23 rounds (Australia through Abu Dhabi). A run is broken by any race the driver didn't start, or started but scored 0 points (finishing 9th or lower, NC, DNF, or DNS). I checked the streaks of every driver who scored points.
+
+**Longest streaks found:**
+- **Kimi Antonelli:** Australia–Monaco (6 races), then broken at Barcelona (DNF, 0 pts). Scored at Austria, then broke at Great Britain (15th, 0 pts). From Belgium (round 10) through Abu Dhabi (round 23) he scored in every race, for **14 consecutive races**.
+- **Lewis Hamilton:** Australia–Italy, 13 consecutive scoring races. Broken by Spain (DNF, 0 pts).
+- **Max Verstappen:** Italy–Abu Dhabi, 11 consecutive races.
+- **George Russell:** Singapore–Abu Dhabi, 7 consecutive races. Earlier runs were shorter.
+- **Charles Leclerc:** Spain–Abu Dhabi, 10 consecutive races.
+- **Lando Norris:** 8 consecutive races at most.
+- **Isack Hadjar:** Canada–Hungary, 7 consecutive races.
+- Piastri, Lawson, Lindblad, Gasly, Colapinto, Hulkenberg, Ocon, Bearman, Alonso, Bortoleto, Albon, Sainz and Perez all had shorter runs. Tsunoda had no run of more than one race. Bottas and Stroll never scored.
+
+Antonelli's run of 14 is the longest, one more than Hamilton's 13.
+
+ANSWER: Kimi Antonelli, 14 races",
+2026-12-15 13:29:48,claude-haiku-5-5,Q8,3,True,"Kimi Antonelli, 14 races","['Antonelli', 14]",36.1,104,0,24062,10439,9840,0.005471,end_turn,"**Method:** The table has 23 races in calendar order. A driver scores points when they finish in the top 10. The longest run that matters is for Kimi Antonelli, so I checked each driver's sequence against it.
+
+**Key runs:**
+
+- **Kimi Antonelli:** Scored in every race from Belgium through Abu Dhabi: Belgium (1st), Hungary (3rd), Netherlands (2nd), Italy (1st), Spain (1st), Azerbaijan (5th), Bahrain (2nd), Singapore (3rd), United States (1st), Mexico (3rd), Brazil (5th), Las Vegas (4th), Qatar (1st), Abu Dhabi (3rd). That is 14 consecutive races. The run is broken before Belgium by Great Britain, where he finished 15th with no points.
+- **Lewis Hamilton:** Scored in 13 consecutive races, Australia through Italy. He retired in Spain.
+- **Max Verstappen:** Scored in 11 consecutive races, Italy through Abu Dhabi.
+- **Charles Leclerc:** Longest run is 10 (Spain through Abu Dhabi).
+- **Lando Norris:** Longest run is 8 (Spain-adjacent stretch, Barcelona through Spain).
+- **George Russell:** Longest run is 7 (Singapore through Abu Dhabi).
+- **Isack Hadjar:** Longest run is 7 (Canada through Hungary).
+- **Other drivers** (Piastri, Lawson, Gasly, Lindblad, Colapinto, Bearman, Sainz, Alonso) had runs of 5 or fewer.
+
+Antonelli's run of 14 is the longest.
+
+ANSWER: Kimi Antonelli, 14 races",
+2026-12-15 13:29:48,claude-haiku-5-5,Q9,1,True,13,[13],6.3,121,0,24062,1881,1003,0.001193,end_turn,"I went through each race and compared Hamilton's and Leclerc's finishing positions. A classified finish (a numeric position) beats a non-classified one (NC), and if both were non-classified, the race counts for neither.
+
+- **Australia:** Leclerc 3rd, Hamilton 4th. Not counted.
+- **China:** Hamilton 3rd, Leclerc 4th. Counted (1).
+- **Japan:** Leclerc 3rd, Hamilton 6th. Not counted.
+- **Miami:** Hamilton 6th, Leclerc 8th. Counted (2).
+- **Canada:** Hamilton 2nd, Leclerc 4th. Counted (3).
+- **Monaco:** Hamilton 2nd, Leclerc NC (DNF). Counted (4).
+- **Barcelona-Catalunya:** Hamilton 1st, Leclerc 15th. Counted (5).
+- **Austria:** Hamilton 5th, Leclerc 8th. Counted (6).
+- **Great Britain:** Leclerc 1st, Hamilton 3rd. Not counted.
+- **Belgium:** Leclerc 2nd, Hamilton 4th. Not counted.
+- **Hungary:** Leclerc 4th, Hamilton 5th. Not counted.
+- **Netherlands:** Hamilton 4th, Leclerc 5th. Counted (7).
+- **Italy:** Hamilton 6th, Leclerc NC (DNF). Counted (8).
+- **Spain:** Leclerc 4th, Hamilton NC (DNF). Not counted.
+- **Azerbaijan:** Leclerc 4th, Hamilton 6th. Not counted.
+- **Bahrain:** Hamilton 3rd, Leclerc 4th. Counted (9).
+- **Singapore:** Leclerc 2nd, Hamilton 6th. Not counted.
+- **United States:** Leclerc 2nd, Hamilton 4th. Not counted.
+- **Mexico:** Hamilton 2nd, Leclerc 4th. Counted (10).
+- **Brazil:** Leclerc 8th, Hamilton 9th. Not counted.
+- **Las Vegas:** Hamilton 7th, Leclerc 10th. Counted (11).
+- **Qatar:** Hamilton 6th, Leclerc 7th. Counted (12).
+- **Abu Dhabi:** Hamilton 6th, Leclerc 7th. Counted (13).
+
+Hamilton finished ahead of Leclerc in 13 races.
+
+ANSWER: 13",
+2026-12-15 13:29:48,claude-haiku-5-5,Q9,2,True,13,[13],7.4,121,0,24062,2016,1513,0.001261,end_turn,"I checked each race where both Hamilton and Leclerc appear (all 24 races), comparing their finishing positions. A classified finish beats a non-classified (NC) one.
+
+- **Hamilton ahead (13 races):** China (3rd vs 4th), Miami (6th vs 8th), Canada (2nd vs 4th), Monaco (2nd vs NC), Barcelona-Catalunya (1st vs 15th), Austria (5th vs 8th), Netherlands (4th vs 5th), Italy (6th vs NC), Bahrain (3rd vs 4th), Mexico (2nd vs 4th), Las Vegas (7th vs 10th), Qatar (6th vs 7th), Abu Dhabi (6th vs 7th).
+- **Leclerc ahead (11 races):** Australia, Japan, Great Britain, Belgium, Hungary, Spain, Azerbaijan, Singapore, United States, Brazil. That is 10 races, so the two groups do not sum to 24 as I first listed them. Recounting the remaining races, Spain (Leclerc 4th, Hamilton NC) and Brazil (Leclerc 8th, Hamilton 9th) are the ones that complete the set, so the Leclerc-ahead races are 10 and the Hamilton-ahead races are 13, for 23 races in total.
+
+Since the count of races where Hamilton finished ahead is 13 regardless of how the remaining race is handled, that is the answer.
+
+ANSWER: 13",
+2026-12-15 13:29:48,claude-haiku-5-5,Q9,3,True,13,[13],7.3,121,0,24062,2001,1539,0.001253,end_turn,"I checked each race where both drivers appear, comparing their finishing positions. A numbered position counts as classified and beats an NC entry. Hamilton finished ahead in 13 races:
+
+1. China: Hamilton 3rd, Leclerc 4th
+2. Miami: Hamilton 6th, Leclerc 8th
+3. Canada: Hamilton 2nd, Leclerc 4th
+4. Monaco: Hamilton 2nd, Leclerc NC (DNF)
+5. Barcelona-Catalunya: Hamilton 1st, Leclerc 15th
+6. Austria: Hamilton 5th, Leclerc 8th
+7. Netherlands: Hamilton 4th, Leclerc 5th
+8. Italy: Hamilton 6th, Leclerc NC (DNF)
+9. Bahrain: Hamilton 3rd, Leclerc 4th
+10. Mexico: Hamilton 2nd, Leclerc 4th
+11. Las Vegas: Hamilton 7th, Leclerc 10th
+12. Qatar: Hamilton 6th, Leclerc 7th
+13. Abu Dhabi: Hamilton 6th, Leclerc 7th
+
+In the other 10 races Leclerc finished ahead, including Spain and Azerbaijan, where Hamilton was NC or finished behind.
+
+ANSWER: 13",
+2026-12-15 13:29:48,claude-fable-5-2,Q1,1,True,"Qatar, 31.476 seconds","['Qatar', 31.476]",7.2,90,0,24062,716,268,0.034172,end_turn,"Comparing the gap to the winner recorded for the 2nd-place finisher in each race:
+
+| Race | Gap 1st to 2nd (s) |
+|---|---|
+| Australia | 2.974 |
+| China | 5.515 |
+| Japan | 13.722 |
+| Miami | 3.264 |
+| Canada | 10.768 |
+| Monaco | 6.271 |
+| Barcelona-Catalunya | 19.561 |
+| Austria | 1.611 |
+| Great Britain | 0.427 |
+| Belgium | 1.952 |
+| Hungary | 15.080 |
+| Netherlands | 11.536 |
+| Italy | 3.857 |
+| Spain | 4.351 |
+| Azerbaijan | 0.196 |
+| Bahrain | 2.307 |
+| Singapore | 7.335 |
+| United States | 13.078 |
+| Mexico | 0.799 |
+| Brazil | 14.602 |
+| Las Vegas | 0.639 |
+| Qatar | 31.476 |
+| Abu Dhabi | 1.672 |
+
+The largest gap was at Qatar, where Kimi Antonelli won by 31.476 seconds over George Russell; the next largest was Barcelona-Catalunya at 19.561 seconds.
+
+ANSWER: Qatar, 31.476 seconds",
+2026-12-15 13:29:48,claude-fable-5-2,Q1,2,True,"Qatar, 31.476 seconds","['Qatar', 31.476]",5.1,90,0,24062,417,268,0.022212,end_turn,"Comparing the second-place finisher's gap to the winner in each of the 23 races, the largest is Qatar, where George Russell finished 31.476 seconds behind Kimi Antonelli.
+
+The next largest gaps were Barcelona-Catalunya (19.561 s), Hungary (15.080 s) and Brazil (14.602 s), so Qatar is clearly the biggest.
+
+ANSWER: Qatar, 31.476 seconds",
+2026-12-15 13:29:48,claude-fable-5-2,Q1,3,True,"Qatar, 31.476 seconds","['Qatar', 31.476]",5.3,90,0,24062,470,253,0.024332,end_turn,"Comparing the ""Time/Retired"" value of the 2nd-place finisher in each race (which is the gap to the winner):
+
+- Qatar: +31.476 (Antonelli over Russell)
+- Barcelona-Catalunya: +19.561
+- Hungary: +15.080
+- Brazil: +14.602
+- Japan: +13.722
+- United States: +13.078
+- Netherlands: +11.536
+- Canada: +10.768
+- All other races: under 8 seconds
+
+The largest gap was at Qatar, where Kimi Antonelli won by 31.476 seconds over George Russell.
+
+ANSWER: Qatar, 31.476 seconds",
+2026-12-15 13:29:48,claude-fable-5-2,Q2,1,True,"Kimi Antonelli, 118 points","['Antonelli', 118]",3.9,98,0,24062,253,76,0.015716,end_turn,"Taking the first five races in the table as Australia, China, Japan, Miami and Canada, I summed each leading driver's points from the Points column.
+
+Kimi Antonelli scored 18 (Australia) + 25 (China) + 25 (Japan) + 25 (Miami) + 25 (Canada) = 118 points.
+
+The nearest rival, George Russell, scored 25 + 18 + 12 + 12 + 0 = 67 points, so no other driver comes close.
+
+ANSWER: Kimi Antonelli, 118 points",
+2026-12-15 13:29:48,claude-fable-5-2,Q2,2,True,"Kimi Antonelli, 118 points","['Antonelli', 118]",4.4,98,0,24062,318,86,0.018316,end_turn,"Taking the first five races in the table as Australia, China, Japan, Miami and Canada, I summed each leading driver's points.
+
+Kimi Antonelli scored 18 (Australia) + 25 (China) + 25 (Japan) + 25 (Miami) + 25 (Canada) = 118 points.
+
+The nearest rivals are well behind:
+- George Russell: 25 + 18 + 12 + 12 + 0 = 67
+- Lewis Hamilton: 12 + 15 + 8 + 8 + 18 = 61
+- Charles Leclerc: 15 + 12 + 15 + 4 + 12 = 58
+
+ANSWER: Kimi Antonelli, 118 points",
+2026-12-15 13:29:48,claude-fable-5-2,Q2,3,True,"Kimi Antonelli, 118 points","['Antonelli', 118]",4.3,98,0,24062,296,86,0.017436,end_turn,"The first five races in the table are Australia, China, Japan, Miami and Canada.
+
+Kimi Antonelli's points in those races:
+- Australia: 18 (2nd)
+- China: 25 (1st)
+- Japan: 25 (1st)
+- Miami: 25 (1st)
+- Canada: 25 (1st)
+
+Total: 18 + 25 + 25 + 25 + 25 = 118 points.
+
+No other driver comes close: he won four of the five races, and the next-best, George Russell, has 25 + 18 + 12 + 12 + 0 = 67.
+
+ANSWER: Kimi Antonelli, 118 points",
+2026-12-15 13:29:48,claude-fable-5-2,Q3,1,True,"Lance Stroll, 14","['Stroll', 14]",9.6,75,0,24062,1075,854,0.048412,end_turn,"Counting every row where the Time/Retired column reads ""DNF"" (including the few cases where a driver was still given a classified position), Lance Stroll has the most.
+
+Stroll's 14 DNFs came at China, Japan, Monaco, Barcelona-Catalunya, Austria, Belgium, Netherlands, Italy, Spain, Azerbaijan, Singapore, Mexico, Brazil and Qatar. His Australia result (+15 laps, not classified) is not marked DNF, so it is not counted.
+
+The next highest are Valtteri Bottas with 11 and Fernando Alonso with 9.
+
+ANSWER: Lance Stroll, 14",
+2026-12-15 13:29:48,claude-fable-5-2,Q3,2,True,"Lance Stroll, 14","['Stroll', 14]",10.5,75,0,24062,1147,929,0.051292,end_turn,"Counting every row where the Time/Retired column reads ""DNF"" (including the few cases where a driver was still given a classified position), Lance Stroll has the most with 14.
+
+His DNFs came at China, Japan, Monaco, Barcelona-Catalunya, Austria, Belgium, Netherlands, Italy, Spain, Azerbaijan, Singapore, Mexico, Brazil and Qatar. His Australia result (""+15 laps"", not classified) is not marked DNF, so I did not count it.
+
+The next highest are Valtteri Bottas with 11 and Fernando Alonso with 9.
+
+ANSWER: Lance Stroll, 14",
+2026-12-15 13:29:48,claude-fable-5-2,Q3,3,True,"Lance Stroll, 14","['Stroll', 14]",9.3,75,0,24062,1018,806,0.046132,end_turn,"Counting every row where the Time/Retired column reads ""DNF"" (so excluding DNS entries and non-classified finishes such as Stroll's ""+15 laps"" in Australia), Lance Stroll has the most.
+
+Stroll's 14 DNFs came in China, Japan, Monaco, Barcelona-Catalunya, Austria, Belgium, Netherlands, Italy, Spain, Azerbaijan, Singapore, Mexico, Brazil and Qatar.
+
+The next closest drivers were Valtteri Bottas with 11 and Fernando Alonso with 9.
+
+ANSWER: Lance Stroll, 14",
+2026-12-15 13:29:48,claude-fable-5-2,Q4,1,True,"Kimi Antonelli, 8","['Antonelli', 8]",8.2,87,0,24062,895,485,0.041308,end_turn,"Going through the Set Fastest Lap column race by race, the drivers marked ""Yes"" are:
+
+- Australia: Verstappen
+- China: Antonelli
+- Japan: Antonelli
+- Miami: Norris
+- Canada: Antonelli
+- Monaco: Antonelli
+- Barcelona-Catalunya: Hamilton
+- Austria: Antonelli
+- Great Britain: Antonelli
+- Belgium: Norris
+- Hungary: Leclerc
+- Netherlands: Leclerc
+- Italy: no driver marked ""Yes""
+- Spain: Russell
+- Azerbaijan: Russell
+- Bahrain: Verstappen
+- Singapore: Leclerc
+- United States: Leclerc
+- Mexico: Hamilton
+- Brazil: Antonelli
+- Las Vegas: Lawson
+- Qatar: Antonelli
+- Abu Dhabi: Verstappen
+
+Totals: Antonelli 8, Leclerc 4, Verstappen 3, Norris 2, Hamilton 2, Russell 2, Lawson 1.
+
+Kimi Antonelli set the most fastest laps, with 8.
+
+ANSWER: Kimi Antonelli, 8",
+2026-12-15 13:29:48,claude-fable-5-2,Q4,2,True,"Kimi Antonelli, 8","['Antonelli', 8]",7.4,87,0,24062,779,370,0.036668,end_turn,"Going race by race, the driver marked ""Yes"" in the Set Fastest Lap column is:
+
+- Australia: Verstappen
+- China: Antonelli
+- Japan: Antonelli
+- Miami: Norris
+- Canada: Antonelli
+- Monaco: Antonelli
+- Barcelona-Catalunya: Hamilton
+- Austria: Antonelli
+- Great Britain: Antonelli
+- Belgium: Norris
+- Hungary: Leclerc
+- Netherlands: Leclerc
+- Italy: no driver marked ""Yes""
+- Spain: Russell
+- Azerbaijan: Russell
+- Bahrain: Verstappen
+- Singapore: Leclerc
+- United States: Leclerc
+- Mexico: Hamilton
+- Brazil: Antonelli
+- Las Vegas: Lawson
+- Qatar: Antonelli
+- Abu Dhabi: Verstappen
+
+Totals: Antonelli 8, Leclerc 4, Verstappen 3, Norris 2, Hamilton 2, Russell 2, Lawson 1.
+
+Kimi Antonelli set the most fastest laps, with 8.
+
+ANSWER: Kimi Antonelli, 8",
+2026-12-15 13:29:48,claude-fable-5-2,Q4,3,True,"Kimi Antonelli, 8","['Antonelli', 8]",6.9,87,0,24062,706,359,0.033748,end_turn,"Counting the ""Yes"" entries in the Set Fastest Lap column race by race:
+
+| Driver | Races marked ""Yes"" | Count |
+|---|---|---|
+| Kimi Antonelli | China, Japan, Canada, Monaco, Austria, Great Britain, Brazil, Qatar | 8 |
+| Charles Leclerc | Hungary, Netherlands, Singapore, United States | 4 |
+| Max Verstappen | Australia, Bahrain, Abu Dhabi | 3 |
+| Lando Norris | Miami, Belgium | 2 |
+| Lewis Hamilton | Barcelona-Catalunya, Mexico | 2 |
+| George Russell | Spain, Azerbaijan | 2 |
+| Liam Lawson | Las Vegas | 1 |
+
+Italy has no driver marked ""Yes"", so the column accounts for 22 of the 23 races.
+
+Kimi Antonelli set the most fastest laps, with 8.
+
+ANSWER: Kimi Antonelli, 8",
+2026-12-15 13:29:48,claude-fable-5-2,Q5,1,True,Kimi Antonelli,['Antonelli'],2.4,72,0,24062,94,0,0.009148,end_turn,"According to the table, the Monaco row with Position 1 is Kimi Antonelli (No. 12, Mercedes), who started from grid position 1 and completed 78 laps in 2:23:31.243, also setting the fastest lap.
+
+ANSWER: Kimi Antonelli",
+2026-12-15 13:29:48,claude-fable-5-2,Q5,2,True,Kimi Antonelli,['Antonelli'],3.1,72,0,24062,100,0,0.009388,end_turn,"Looking at the Monaco rows in the table, the driver listed in Position 1 is Kimi Antonelli (No. 12, Mercedes), who started from grid position 1, completed 78 laps in 2:23:31.243, and scored 25 points.
+
+ANSWER: Kimi Antonelli",
+2026-12-15 13:29:48,claude-fable-5-2,Q5,3,True,Kimi Antonelli,['Antonelli'],2.6,72,0,24062,100,0,0.009388,end_turn,"Looking at the Monaco rows in the table, the driver listed in Position 1 is Kimi Antonelli (No. 12, Mercedes), who started from grid position 1, completed 78 laps in 2:23:31.243, and scored 25 points.
+
+ANSWER: Kimi Antonelli",
+2026-12-15 13:29:48,claude-fable-5-2,Q6,1,True,"4 drivers — Kimi Antonelli, George Russell, Lewis Hamilton, Max Verstappen","[4, 'Russell', 'Antonelli', 'Verstappen', 'Hamilton']",30.5,106,0,24062,3838,2967,0.15918,end_turn,"**Approach:** I summed each driver's points race by race and tracked who sat 2nd after each round.
+
+| After race | Leader | 2nd place |
+|---|---|---|
+| Australia | Russell 25 | Antonelli 18 |
+| China | Antonelli 43 / Russell 43 (tied) | Antonelli or Russell |
+| Japan | Antonelli 68 | Russell 55 |
+| Miami | Antonelli 93 | Russell 67 |
+| Canada | Antonelli 118 | Russell 67 (Hamilton 61) |
+| Monaco | Antonelli 143 | Hamilton 79 (Russell 67) |
+| Barcelona-Catalunya | Antonelli 143 | Hamilton 104 |
+| Austria | Antonelli 158 | Hamilton 114 (Russell 110) |
+| Great Britain | Antonelli 158 | Hamilton 129 (Russell 128) |
+| Belgium | Antonelli 183 | Hamilton 141 |
+| Hungary | Antonelli 198 | Hamilton 151 |
+| Netherlands | Antonelli 216 | Hamilton 163 |
+| Italy | Antonelli 241 | Hamilton 171 (Russell 167) |
+| Spain | Antonelli 266 | Russell 177 (Hamilton 171) |
+| Azerbaijan | Antonelli 276 | Russell 202 |
+| Bahrain | Antonelli 294 | Russell 202 (Hamilton 194) |
+| Singapore | Antonelli 309 | Russell 204 (Hamilton 202, Verstappen 201) |
+| United States | Antonelli 334 | Verstappen 216 (Hamilton 214) |
+| Mexico | Antonelli 349 | Verstappen 241 |
+| Brazil | Antonelli 359 | Verstappen 259 |
+| Las Vegas | Antonelli 371 | Verstappen 284 |
+| Qatar | Antonelli 396 | Verstappen 296 |
+| Abu Dhabi | Antonelli 411 | Verstappen 321 |
+
+After China, Antonelli and Russell were level on 43 points with one win and one second place each. The tie does not affect the answer, because each of them held 2nd outright at another point (Antonelli after Australia, Russell after Japan).
+
+No other driver (Leclerc, Norris, Piastri, Hadjar) ever reached 2nd.
+
+ANSWER: 4 drivers — Kimi Antonelli, George Russell, Lewis Hamilton, Max Verstappen",
+2026-12-15 13:29:48,claude-fable-5-2,Q6,2,True,"4 drivers — Kimi Antonelli, George Russell, Lewis Hamilton, Max Verstappen","[4, 'Russell', 'Antonelli', 'Verstappen', 'Hamilton']",29.1,106,0,24062,3584,2541,0.14902,end_turn,"**Approach:** I summed the Points column cumulatively, race by race, for each driver and noted who sat 2nd after each round.
+
+| After race | Leader | 2nd place (points) | Next closest |
+|---|---|---|---|
+| Australia | Russell 25 | Antonelli (18) | Leclerc 15 |
+| China | Antonelli / Russell tied on 43 | the other of the two (43) | Hamilton, Leclerc 27 |
+| Japan | Antonelli 68 | Russell (55) | Leclerc 42 |
+| Miami | Antonelli 93 | Russell (67) | Leclerc 46 |
+| Canada | Antonelli 118 | Russell (67) | Hamilton 61 |
+| Monaco | Antonelli 143 | Hamilton (79) | Russell 67 |
+| Barcelona-Catalunya | Antonelli 143 | Hamilton (104) | Russell 85 |
+| Austria | Antonelli 158 | Hamilton (114) | Russell 110 |
+| Great Britain | Antonelli 158 | Hamilton (129) | Russell 128 |
+| Belgium | Antonelli 183 | Hamilton (141) | Russell 128 |
+| Hungary | Antonelli 198 | Hamilton (151) | Russell 134 |
+| Netherlands | Antonelli 216 | Hamilton (163) | Russell 149 |
+| Italy | Antonelli 241 | Hamilton (171) | Russell 167 |
+| Spain | Antonelli 266 | Russell (177) | Hamilton 171 |
+| Azerbaijan | Antonelli 276 | Russell (202) | Hamilton 179 |
+| Bahrain | Antonelli 294 | Russell (202) | Hamilton 194 |
+| Singapore | Antonelli 309 | Russell (204) | Hamilton 202, Verstappen 201 |
+| United States | Antonelli 334 | Verstappen (216) | Hamilton 214 |
+| Mexico | Antonelli 349 | Verstappen (241) | Hamilton 232 |
+| Brazil | Antonelli 359 | Verstappen (259) | Hamilton 234 |
+| Las Vegas | Antonelli 371 | Verstappen (284) | Hamilton 240 |
+| Qatar | Antonelli 396 | Verstappen (296) | Russell 248 |
+| Abu Dhabi | Antonelli 411 | Verstappen (321) | Russell 260 |
+
+**Note on the China tie:** Antonelli and Russell were level on 43 with identical results (one win and one second each), so the table cannot separate them. This does not affect the answer, because Antonelli was clearly 2nd after Australia and Russell was clearly 2nd after Japan.
+
+**Result:** Four different drivers held 2nd place at some point: Kimi Antonelli, George Russell, Lewis Hamilton and Max Verstappen.
+
+ANSWER: 4 drivers — Kimi Antonelli, George Russell, Lewis Hamilton, Max Verstappen",
+2026-12-15 13:29:48,claude-fable-5-2,Q6,3,True,"4 — Kimi Antonelli, George Russell, Lewis Hamilton, Max Verstappen","[4, 'Russell', 'Antonelli', 'Verstappen', 'Hamilton']",30.6,106,0,24062,3824,2791,0.15862,end_turn,"**Approach:** I summed each driver's points race by race in the order the table lists them and noted who sat 2nd after each round.
+
+| After race | Leader (pts) | 2nd place (pts) | 3rd (pts) |
+|---|---|---|---|
+| Australia | Russell 25 | Antonelli 18 | Leclerc 15 |
+| China | Antonelli 43 / Russell 43 (tied) | — | Hamilton 27 / Leclerc 27 |
+| Japan | Antonelli 68 | Russell 55 | Leclerc 42 |
+| Miami | Antonelli 93 | Russell 67 | Leclerc 46 |
+| Canada | Antonelli 118 | Russell 67 | Hamilton 61 |
+| Monaco | Antonelli 143 | Hamilton 79 | Russell 67 |
+| Barcelona-Catalunya | Antonelli 143 | Hamilton 104 | Russell 85 |
+| Austria | Antonelli 158 | Hamilton 114 | Russell 110 |
+| Great Britain | Antonelli 158 | Hamilton 129 | Russell 128 |
+| Belgium | Antonelli 183 | Hamilton 141 | Russell 128 |
+| Hungary | Antonelli 198 | Hamilton 151 | Russell 134 |
+| Netherlands | Antonelli 216 | Hamilton 163 | Russell 149 |
+| Italy | Antonelli 241 | Hamilton 171 | Russell 167 |
+| Spain | Antonelli 266 | Russell 177 | Hamilton 171 |
+| Azerbaijan | Antonelli 276 | Russell 202 | Hamilton 179 |
+| Bahrain | Antonelli 294 | Russell 202 | Hamilton 194 |
+| Singapore | Antonelli 309 | Russell 204 | Hamilton 202 (Verstappen 201) |
+| United States | Antonelli 334 | Verstappen 216 | Hamilton 214 |
+| Mexico | Antonelli 349 | Verstappen 241 | Hamilton 232 |
+| Brazil | Antonelli 359 | Verstappen 259 | Hamilton 234 |
+| Las Vegas | Antonelli 371 | Verstappen 284 | Hamilton 240 |
+| Qatar | Antonelli 396 | Verstappen 296 | Hamilton 248 |
+| Abu Dhabi | Antonelli 411 | Verstappen 321 | Hamilton 256 |
+
+After China, Antonelli and Russell were level on 43 with one win and one second place each, so the table cannot separate them. This does not affect the answer, because each of them holds 2nd outright at another point (Antonelli after Australia, Russell after Japan).
+
+Four different drivers held 2nd place: Kimi Antonelli, George Russell, Lewis Hamilton and Max Verstappen.
+
+ANSWER: 4 — Kimi Antonelli, George Russell, Lewis Hamilton, Max Verstappen",
+2026-12-15 13:29:48,claude-fable-5-2,Q7,1,True,"Max Verstappen, by 191 points (321 vs Isack Hadjar's 130)","['Verstappen', 191]",24.2,99,0,24062,2915,2389,0.122204,end_turn,"**Approach:** I summed each driver's points across all 23 races, paired each driver with the teammate who started the most races for the same team, and compared the gaps.
+
+**Red Bull Racing:** Max Verstappen's main teammate is Isack Hadjar, who started 20 races for the team (Liam Lawson replaced him for only three: Netherlands, Italy and Spain).
+
+- Verstappen: 8 + 0 + 4 + 10 + 15 + 0 + 12 + 18 + 0 + 15 + 18 + 0 + 15 + 18 + 18 + 25 + 25 + 15 + 25 + 18 + 25 + 12 + 25 = **321**
+- Hadjar: 0 + 4 + 0 + 0 + 10 + 15 + 8 + 8 + 10 + 8 + 8 + 15 + 10 + 1 + 8 + 2 + 15 + 0 + 4 + 4 = **130**
+- Gap: 321 − 130 = **191**
+
+**Other large gaps checked:**
+
+- Mercedes: Kimi Antonelli 411 vs George Russell 260, a gap of 151.
+- McLaren: Lando Norris 251 vs Oscar Piastri 179, a gap of 72.
+
+I did not total the remaining teams in full: Ferrari's two drivers scored closely race by race, and the other teams score too few points to produce a gap near 191.
+
+Verstappen has the largest margin over his main teammate.
+
+ANSWER: Max Verstappen, by 191 points (321 vs Isack Hadjar's 130)",
+2026-12-15 13:29:48,claude-fable-5-2,Q7,2,True,"Max Verstappen, by 191 points (321 vs Isack Hadjar's 130)","['Verstappen', 191]",22.6,99,0,24062,2712,2209,0.114084,end_turn,"**Approach:** I summed the Points column for each driver across all 23 races, then compared each driver with the teammate who started the most races for the same team.
+
+**Red Bull Racing** (Hadjar is the main teammate with 20 starts; Lawson only stood in for 3 races):
+
+- Max Verstappen: 8 + 0 + 4 + 10 + 15 + 0 + 12 + 18 + 0 + 15 + 18 + 0 + 15 + 18 + 18 + 25 + 25 + 15 + 25 + 18 + 25 + 12 + 25 = **321**
+- Isack Hadjar: 0 + 4 + 0 + 0 + 10 + 15 + 8 + 8 + 10 + 8 + 8 + 15 + 10 + 1 + 8 + 2 + 15 + 0 + 4 + 4 = **130**
+- Gap: 321 − 130 = **191**
+
+**Closest rivals for the largest gap:**
+
+- Mercedes: Kimi Antonelli 411 vs George Russell 260, a gap of 151.
+- McLaren: Lando Norris 251 vs Oscar Piastri 179, a gap of 72.
+
+I did not total the remaining teams in full: the two Ferrari drivers are closely matched, and the other teams score too few points for a gap near 191 to be possible.
+
+Verstappen has the largest margin over his main teammate.
+
+ANSWER: Max Verstappen, by 191 points (321 vs Isack Hadjar's 130)",
+2026-12-15 13:29:48,claude-fable-5-2,Q7,3,True,"Max Verstappen, by 191 points (321 vs Isack Hadjar's 130)","['Verstappen', 191]",22.8,99,0,24062,2674,2109,0.112564,end_turn,"**Approach:** Sum each driver's points across all 23 races, pair each driver with the teammate who started the most races for that team, and compare the gaps.
+
+**The two largest gaps:**
+
+| Team | Driver | Points | Main teammate | Points | Gap |
+|---|---|---|---|---|---|
+| Red Bull Racing | Max Verstappen | 321 | Isack Hadjar | 130 | 191 |
+| Mercedes | Kimi Antonelli | 411 | George Russell | 260 | 151 |
+
+**Red Bull detail:** Hadjar is Verstappen's main teammate, with 20 races for the team; Liam Lawson filled the seat for only three (Netherlands, Italy, Spain).
+
+- Verstappen: 8 + 0 + 4 + 10 + 15 + 0 + 12 + 18 + 0 + 15 + 18 + 0 + 15 + 18 + 18 + 25 + 25 + 15 + 25 + 18 + 25 + 12 + 25 = 321
+- Hadjar: 0 + 4 + 0 + 0 + 10 + 15 + 8 + 8 + 10 + 8 + 8 + 15 + 10 + 1 + 8 + 2 + 15 + 0 + 4 + 4 = 130
+
+**Other teams:** I did not total these in full. The Ferrari and McLaren pairs score similarly race to race, and the remaining teams score too few points in total for any gap to approach 191.
+
+Max Verstappen has the largest margin, outscoring Isack Hadjar by 191 points.
+
+ANSWER: Max Verstappen, by 191 points (321 vs Isack Hadjar's 130)",
+2026-12-15 13:29:48,claude-fable-5-2,Q8,1,True,"Kimi Antonelli, 14 races","['Antonelli', 14]",17.5,104,0,24062,2026,1583,0.086684,end_turn,"**Approach:** I went through each front-running driver's points race by race in calendar order (23 races, Australia to Abu Dhabi) and looked for the longest unbroken run of points finishes.
+
+**Kimi Antonelli** scored in the first six races, then failed to score in Barcelona-Catalunya (16th, DNF) and Great Britain (15th), with a podium in Austria between them. From Belgium onward he scored in every race to the end of the season:
+
+Belgium (25), Hungary (15), Netherlands (18), Italy (25), Spain (25), Azerbaijan (10), Bahrain (18), Singapore (15), United States (25), Mexico (15), Brazil (10), Las Vegas (12), Qatar (25), Abu Dhabi (15) — 14 consecutive races.
+
+**Closest rivals:**
+- Lewis Hamilton: 13 races, Australia through Italy, ended by his DNF in Spain.
+- Max Verstappen: 11 races, Italy through Abu Dhabi.
+- Charles Leclerc: 10 races, Spain through Abu Dhabi.
+- Lando Norris: 8 races (twice).
+- George Russell: 7 races.
+
+No other driver comes close, so the longest run is Antonelli's 14.
+
+ANSWER: Kimi Antonelli, 14 races",
+2026-12-15 13:29:48,claude-fable-5-2,Q8,2,True,"Kimi Antonelli, 14 races","['Antonelli', 14]",16.7,104,0,24062,1928,1463,0.082764,end_turn,"**Approach:** I walked through the 23 races in calendar order and counted each driver's unbroken runs of points finishes, focusing on the regular front-runners.
+
+**Kimi Antonelli** scored no points at Great Britain (15th), then scored in every race from Belgium to Abu Dhabi:
+
+Belgium 25, Hungary 15, Netherlands 18, Italy 25, Spain 25, Azerbaijan 10, Bahrain 18, Singapore 15, United States 25, Mexico 15, Brazil 10, Las Vegas 12, Qatar 25, Abu Dhabi 15 — a run of 14 races.
+
+**Closest rivals:**
+
+| Driver | Longest run | Span | Ended/started by |
+|---|---|---|---|
+| Lewis Hamilton | 13 | Australia to Italy | DNF in Spain |
+| Max Verstappen | 11 | Italy to Abu Dhabi | DNF in Netherlands before it |
+| Charles Leclerc | 10 | Spain to Abu Dhabi | DNF in Italy before it |
+| Lando Norris | 8 | Barcelona to Spain, and Bahrain to Abu Dhabi | DNF in Azerbaijan between them |
+
+No other driver comes close, so Antonelli's 14-race run is the longest.
+
+ANSWER: Kimi Antonelli, 14 races",
+2026-12-15 13:29:48,claude-fable-5-2,Q8,3,True,"Kimi Antonelli, 14 races","['Antonelli', 14]",17.3,104,0,24062,1996,1597,0.085484,end_turn,"Going through the races in calendar order and tracking each driver's points finishes, the longest streaks are:
+
+- **Kimi Antonelli:** scored in the first six races, then failed to score at Barcelona-Catalunya (DNF) and Great Britain (15th). From Belgium onward he scored in every race: Belgium, Hungary, Netherlands, Italy, Spain, Azerbaijan, Bahrain, Singapore, United States, Mexico, Brazil, Las Vegas, Qatar and Abu Dhabi — 14 consecutive races.
+- **Lewis Hamilton:** scored in the first 13 races (Australia through Italy) before a DNF in Spain — 13 races.
+- **Max Verstappen:** scored in the last 11 races (Italy through Abu Dhabi) after a DNF in the Netherlands — 11 races.
+- **Charles Leclerc:** scored in the last 10 races (Spain through Abu Dhabi) after a DNF in Italy — 10 races.
+
+No other driver exceeds 8 (Norris had two runs of 8; Russell and Hadjar peaked at 7).
+
+ANSWER: Kimi Antonelli, 14 races",
+2026-12-15 13:29:48,claude-fable-5-2,Q9,1,True,13,[13],11.9,121,0,24062,1446,856,0.06362,end_turn,"Comparing the two Ferrari drivers race by race (23 races):
+
+| Race | Hamilton | Leclerc | Ahead |
+|---|---|---|---|
+| Australia | 4 | 3 | Leclerc |
+| China | 3 | 4 | Hamilton |
+| Japan | 6 | 3 | Leclerc |
+| Miami | 6 | 8 | Hamilton |
+| Canada | 2 | 4 | Hamilton |
+| Monaco | 2 | NC | Hamilton |
+| Barcelona-Catalunya | 1 | 15 | Hamilton |
+| Austria | 5 | 8 | Hamilton |
+| Great Britain | 3 | 1 | Leclerc |
+| Belgium | 4 | 2 | Leclerc |
+| Hungary | 5 | 4 | Leclerc |
+| Netherlands | 4 | 5 | Hamilton |
+| Italy | 6 | NC | Hamilton |
+| Spain | NC | 4 | Leclerc |
+| Azerbaijan | 6 | 4 | Leclerc |
+| Bahrain | 3 | 4 | Hamilton |
+| Singapore | 6 | 2 | Leclerc |
+| United States | 4 | 2 | Leclerc |
+| Mexico | 2 | 4 | Hamilton |
+| Brazil | 9 | 8 | Leclerc |
+| Las Vegas | 7 | 10 | Hamilton |
+| Qatar | 6 | 7 | Hamilton |
+| Abu Dhabi | 6 | 7 | Hamilton |
+
+Hamilton finished ahead in 13 races and Leclerc in 10; there was no race where both were non-classified.
+
+ANSWER: 13",
+2026-12-15 13:29:48,claude-fable-5-2,Q9,2,True,13,[13],11.8,121,0,24062,1439,849,0.06334,end_turn,"Comparing the two Ferrari drivers race by race (23 races):
+
+| Race | Hamilton | Leclerc | Ahead |
+|---|---|---|---|
+| Australia | 4 | 3 | Leclerc |
+| China | 3 | 4 | Hamilton |
+| Japan | 6 | 3 | Leclerc |
+| Miami | 6 | 8 | Hamilton |
+| Canada | 2 | 4 | Hamilton |
+| Monaco | 2 | NC | Hamilton |
+| Barcelona-Catalunya | 1 | 15 | Hamilton |
+| Austria | 5 | 8 | Hamilton |
+| Great Britain | 3 | 1 | Leclerc |
+| Belgium | 4 | 2 | Leclerc |
+| Hungary | 5 | 4 | Leclerc |
+| Netherlands | 4 | 5 | Hamilton |
+| Italy | 6 | NC | Hamilton |
+| Spain | NC | 4 | Leclerc |
+| Azerbaijan | 6 | 4 | Leclerc |
+| Bahrain | 3 | 4 | Hamilton |
+| Singapore | 6 | 2 | Leclerc |
+| United States | 4 | 2 | Leclerc |
+| Mexico | 2 | 4 | Hamilton |
+| Brazil | 9 | 8 | Leclerc |
+| Las Vegas | 7 | 10 | Hamilton |
+| Qatar | 6 | 7 | Hamilton |
+| Abu Dhabi | 6 | 7 | Hamilton |
+
+Hamilton finished ahead in 13 races and Leclerc in 10; there was no race where both were non-classified.
+
+ANSWER: 13",
+2026-12-15 13:29:48,claude-fable-5-2,Q9,3,True,13,[13],11.5,121,0,24062,1385,795,0.06118,end_turn,"Comparing the two Ferrari drivers race by race (23 races):
+
+| Race | Hamilton | Leclerc | Ahead |
+|---|---|---|---|
+| Australia | 4 | 3 | Leclerc |
+| China | 3 | 4 | Hamilton |
+| Japan | 6 | 3 | Leclerc |
+| Miami | 6 | 8 | Hamilton |
+| Canada | 2 | 4 | Hamilton |
+| Monaco | 2 | NC | Hamilton |
+| Barcelona-Catalunya | 1 | 15 | Hamilton |
+| Austria | 5 | 8 | Hamilton |
+| Great Britain | 3 | 1 | Leclerc |
+| Belgium | 4 | 2 | Leclerc |
+| Hungary | 5 | 4 | Leclerc |
+| Netherlands | 4 | 5 | Hamilton |
+| Italy | 6 | NC | Hamilton |
+| Spain | NC | 4 | Leclerc |
+| Azerbaijan | 6 | 4 | Leclerc |
+| Bahrain | 3 | 4 | Hamilton |
+| Singapore | 6 | 2 | Leclerc |
+| United States | 4 | 2 | Leclerc |
+| Mexico | 2 | 4 | Hamilton |
+| Brazil | 9 | 8 | Leclerc |
+| Las Vegas | 7 | 10 | Hamilton |
+| Qatar | 6 | 7 | Hamilton |
+| Abu Dhabi | 6 | 7 | Hamilton |
+
+Hamilton finished ahead in 13 races and Leclerc in 10; there was no race where both were non-classified.
+
+ANSWER: 13",
